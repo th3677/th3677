@@ -1,5 +1,5 @@
 # Hello, I'm Tanzim 👋  
-Infrastructure Security, Cloud Systems & Threat Intelligence
+Product Security | Application Security | Secure Cloud Engineering
 
 <a href="https://www.linkedin.com/in/tanzim-hossen">
   <img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -8,12 +8,12 @@ Infrastructure Security, Cloud Systems & Threat Intelligence
 ---
 
 ## 🔐 Introduction
-I am deeply interested in **infrastructure security, cloud systems, and threat intelligence**, with a focus on how modern environments are **designed, secured, monitored, and defended**.
+I am deeply interested in **infrastructure security, cloud systems, and secure code design**, with a focus on how modern environments are **designed, secured, monitored, and defended**.
 
 I’m particularly drawn to:
-- How attackers exploit cloud and infrastructure weaknesses  
-- How security telemetry (logs, alerts, signals) can be used to detect real threats  
-- How automation and secure design reduce risk at scale  
+- Applying secure-by-default principles and security controls to defend attackers exploit cloud and infrastructure weaknesses  
+- Integrating security into CI/CD using SAST, dependency scanning, and automation scripts
+- Automation and secure design reduce risk at scale by identifying vulnerabilities through security reviews and assessments
 
 I enjoy working across the full security lifecycle — from **secure architecture and Infrastructure as Code** to **logging, monitoring, and detection**.
 
@@ -61,7 +61,7 @@ The City College of New York (CUNY)
 ---
 
 ## 🎯 Career Direction
-I am pursuing an **entry-level role in Infrastructure Security, Cloud Security, or Security Operations**, where I can:
+I am pursuing an **entry-level role in Infrastructure Security, Product Engineering, or Security Operations**, where I can:
 - Design and secure cloud infrastructure
 - Automate security controls using Infrastructure as Code
 - Analyze security telemetry and threat signals
@@ -75,12 +75,12 @@ Long-term, I aim to specialize in **securing large-scale cloud systems** and app
 
 | Skill | Associated Project |
 |-----------------------------------------------|----------------------------|
+| AWS Secure Cloud Architecture (Terraform) | <a href="https://github.com/th3677/secure-cloud-infra">Terraform Cloud Security Lab</a> |
 | Security Telemetry Pipeline & SIEM Detection Engineering | <a href="https://github.com/th3677/security-telemetry-pipeline"> Telemetry Pipeline Lab</a> |
-| Threat Intelligence Analysis (APTs, TTPs, IoCs) | <a href="https://github.com/th3677/threat-intel">Threat Intelligence</a> |
-| Incident Response Playbook & Security Alert Triage | <a href="https://github.com/th3677/incident-response">Incident Response Playbooks</a> |
 | Detection Implementation & Log Analysis | <a href="https://github.com/th3677/SIEM-lab"> Analysis Lab</a> |
 | Malicious Network Analysis & Wireshark HTTP POST Detection | <a href="https://github.com/th3677/malicous-net">Malicious Traffic Investigation Lab</a> |
-| AWS Secure Cloud Architecture (Terraform) | <a href="https://github.com/th3677/secure-cloud-infra">Terraform Cloud Security Lab</a> |
+| Threat Intelligence Analysis (APTs, TTPs, IoCs) | <a href="https://github.com/th3677/threat-intel">Threat Intelligence</a> |
+| Incident Response Playbook & Security Alert Triage | <a href="https://github.com/th3677/incident-response">Incident Response Playbooks</a> |
 
 ---
 
